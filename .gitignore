@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# build outputs
+build/
+dist/
+
+# environment variables
+.env
+.env.*
+
+# keys and certs
+.ssh/
+*.pem
+*.key
+
+# logs & OS trash
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
